@@ -123,7 +123,7 @@ def chrono_split_index(n: int, test_frac: float = C.TEST_FRAC) -> int:
 
 
 def exclusion_table(df: pd.DataFrame) -> pd.DataFrame:
-    """Apply the pre-registered exclusion rule to every project."""
+    """Apply the exclusion rule, which was fixed in advance, to every project."""
     rows = []
     for proj, g in df.groupby(C.PROJECT):
         g = g.sort_values(C.TIME, kind="mergesort")

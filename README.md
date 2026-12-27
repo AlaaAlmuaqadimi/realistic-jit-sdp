@@ -50,7 +50,7 @@ Expected dataset hashes:
 
 | Component | Where |
 |---|---|
-| Dataset readiness gate, validation, pre-registered exclusion rule | `src/jitsdp/data.py` |
+| Dataset readiness gate, validation, exclusion rule fixed in advance | `src/jitsdp/data.py` |
 | Leakage-free preprocessing (log1p, collinearity filter, scaling fitted on train only) | `src/jitsdp/models.py` |
 | P1 random 70/30 · P2 chronological 70/30 · P3 chronological + latency gap G = 30/90/180 days | `src/jitsdp/protocols.py` |
 | 495 rolling windows (train 12 m → gap 90 d → test 3 m), each paired with a shuffled split of the same commits | `src/jitsdp/protocols.py` |

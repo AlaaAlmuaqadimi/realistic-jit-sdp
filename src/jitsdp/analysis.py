@@ -304,7 +304,7 @@ def data_section(val: dict, excl: pd.DataFrame, out: list):
                f"- Fix-commit timestamps available: **no** -> P3 uses the gap approximation.\n"
                f"- Readiness gate: {json.dumps(s['readiness_gate'])} -> "
                f"**{'PASSED' if s['readiness_passed'] else 'FAILED'}**\n")
-    out.append("Pre-registered exclusion rule: a project is kept only if the chronological "
+    out.append("Exclusion rule (fixed in advance): a project is kept only if the chronological "
                f"70/30 split has at least {C.MIN_CLASS} commits of each class in both parts.\n")
     out.append(_md(excl.set_index("project"), floatfmt=".0f") + "\n")
     if C.DATASET == "apachejit":

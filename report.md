@@ -21,7 +21,7 @@
 - Fix-commit timestamps available: **no** -> P3 uses the gap approximation.
 - Readiness gate: {"1_timestamp": true, "2_change_metrics": true, "3_labels_documented": true, "4_enough_pos_neg": true, "5_latency_protocol": true} -> **PASSED**
 
-Pre-registered exclusion rule: a project is kept only if the chronological 70/30 split has at least 50 commits of each class in both parts.
+Exclusion rule (fixed in advance): a project is kept only if the chronological 70/30 split has at least 50 commits of each class in both parts.
 
 | project                 |   commits |   train_pos |   train_neg |   test_pos |   test_neg | retained   | reason                                      |
 |:------------------------|----------:|------------:|------------:|-----------:|-----------:|:-----------|:--------------------------------------------|
