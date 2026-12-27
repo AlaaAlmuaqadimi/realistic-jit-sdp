@@ -5,7 +5,7 @@
 
 Replication package for the paper
 **"Does Just-in-Time Defect Prediction Survive Realistic Evaluation? Time Order, Label Latency, and Review Effort on 321,288 Commits from Two Datasets"**
-by Farida Hisham Ghariani and Alla Khaled Almuqadimi
+by Farida Hisham Ghariani, Alla Khaled Almuqadimi, and Ahmed Alardawi
 (College of Computer Technology (CCTT), Tripoli, Libya).
 
 The study measures how much of the reported performance of standard JIT defect
