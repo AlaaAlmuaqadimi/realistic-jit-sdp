@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Replication package for the paper
-**"Does Just-in-Time Defect Prediction Survive Realistic Evaluation? Time Order, Label Latency, and Review Effort on 321,288 Commits from Two Datasets"**
+**"Does Just-in-Time Defect Prediction Survive Realistic Evaluation? An Empirical Study of 19 Open-Source Projects"**
 by Farida Hisham Ghariani, Alla Khaled Almuqadimi, and Ahmed Alardawi
 (College of Computer Technology (CCTT), Tripoli, Libya).
 
@@ -42,6 +42,7 @@ python run_all.py --dataset apachejit       # ~19 min on 12 cores -> results/, r
 python run_all.py --dataset kamei           # ~35 min on 12 cores -> results_kamei/, report_kamei.md
 python cross_dataset.py                     # H1-H3 over all 19 projects -> results_combined/, paper/figures/
 python incomplete_labels.py                 # ~12 min: effect of incomplete labels -> results_combined/incomplete_labels_*.csv
+python check_added_numbers.py               # recompute the drops per metric and the tests with one value per project
 python predict.py --example                 # prototype (needs a run_all.py run first)
 ```
 
