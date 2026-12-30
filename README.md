@@ -26,9 +26,9 @@ independent datasets:
 | H2: class weighting helps; ML beats the unsupervised baseline on Recall@20% effort | not supported | not supported | **not supported**, but risk-per-line ranking beats the baseline in both datasets |
 | H3: top-5 SHAP features stable over time (ρ ≥ 0.7) | 0.60 | 0.71 | **0.64, dataset-dependent** |
 
-**Incomplete labels (analysis added after v1.0.0).** Most of the PR-AUC drop of H1 comes from recent commits whose defects had not yet
-been found. When the last two years of each project are removed, the median drop shrinks from 0.067 to 0.004, while MCC still falls
-by 0.067. See `incomplete_labels.py` and `results_combined/incomplete_labels_tests.csv`.
+**Incomplete labels (analysis added after v1.0.0).** Most of the PR-AUC drop of H1 appears to come from recent commits whose defects
+had not yet been found. When the last two years of each project are removed, the median drop shrinks from 0.067 to 0.004, while MCC
+still falls by 0.067. See `incomplete_labels.py` and `results_combined/incomplete_labels_tests.csv`.
 
 ## Reproduce
 
