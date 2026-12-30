@@ -26,6 +26,10 @@ independent datasets:
 | H2: class weighting helps; ML beats the unsupervised baseline on Recall@20% effort | not supported | not supported | **not supported**, but risk-per-line ranking beats the baseline in both datasets |
 | H3: top-5 SHAP features stable over time (ρ ≥ 0.7) | 0.60 | 0.71 | **0.64, dataset-dependent** |
 
+**Incomplete labels (analysis added after v1.0.0).** Most of the PR-AUC drop of H1 comes from recent commits whose defects had not yet
+been found. When the last two years of each project are removed, the median drop shrinks from 0.067 to 0.004, while MCC still falls
+by 0.067. See `incomplete_labels.py` and `results_combined/incomplete_labels_tests.csv`.
+
 ## Reproduce
 
 Requires Python ≥ 3.10.
@@ -37,6 +41,7 @@ python -m pytest -q                         # 12 leakage / protocol / metric tes
 python run_all.py --dataset apachejit       # ~19 min on 12 cores -> results/, report.md
 python run_all.py --dataset kamei           # ~35 min on 12 cores -> results_kamei/, report_kamei.md
 python cross_dataset.py                     # H1-H3 over all 19 projects -> results_combined/, paper/figures/
+python incomplete_labels.py                 # ~12 min: effect of incomplete labels -> results_combined/incomplete_labels_*.csv
 python predict.py --example                 # prototype (needs a run_all.py run first)
 ```
 
